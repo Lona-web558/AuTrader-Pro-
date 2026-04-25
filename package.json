@@ -1,0 +1,17 @@
+{
+  "name": "autrader-pro-functions",
+  "version": "1.0.0",
+  "description": "AuTrader Pro — Firebase Cloud Functions (PayFast Payouts)",
+  "main": "index.js",
+  "engines": {
+    "node": "18"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "firebase-functions": "^4.5.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
